@@ -1,0 +1,101 @@
+Plant,Light,Water,Humidity,Temperature,Soil,Survival
+Snake Plant,Low,Low,Low,Warm,Sandy,1
+Spider Plant,Medium,Medium,Medium,Moderate,Loamy,1
+Peace Lily,Low,High,High,Warm,Peat,1
+Pothos,Low,Medium,Medium,Warm,Loamy,1
+Rubber Plant,Medium,Low,Medium,Warm,Well-draining,1
+Fiddle Leaf Fig,High,Medium,High,Warm,Well-draining,1
+ZZ Plant,Low,Low,Low,Warm,Sandy,1
+Monstera,Medium,Medium,High,Warm,Well-draining,1
+Aloe Vera,High,Low,Low,Warm,Sandy,1
+Boston Fern,Medium,High,High,Cool,Peat,1
+English Ivy,Medium,Medium,Medium,Cool,Loamy,1
+Philodendron,Medium,Medium,High,Warm,Loamy,1
+Chinese Evergreen,Low,Medium,High,Warm,Peat,1
+Dracaena,Low,Low,Medium,Warm,Well-draining,1
+Jade Plant,High,Low,Low,Warm,Sandy,1
+Calathea,Low,High,High,Warm,Peat,1
+Bird of Paradise,High,Medium,Medium,Warm,Well-draining,1
+Croton,High,Medium,High,Warm,Loamy,1
+African Violet,Medium,Medium,High,Moderate,Peat,1
+Parlor Palm,Low,Medium,Medium,Warm,Loamy,1
+Snake Plant,High,High,Low,Cold,Clay,0
+Spider Plant,Low,Low,Low,Cold,Clay,0
+Peace Lily,High,Low,Low,Cold,Sandy,0
+Pothos,High,Low,Low,Cold,Clay,0
+Rubber Plant,Low,High,Low,Cold,Clay,0
+Fiddle Leaf Fig,Low,Low,Low,Cold,Clay,0
+ZZ Plant,High,High,High,Cold,Clay,0
+Monstera,Low,Low,Low,Cold,Clay,0
+Aloe Vera,Low,High,High,Cold,Clay,0
+Boston Fern,High,Low,Low,Warm,Sandy,0
+English Ivy,High,Low,Low,Warm,Clay,0
+Philodendron,High,Low,Low,Cold,Clay,0
+Chinese Evergreen,High,Low,Low,Cold,Sandy,0
+Dracaena,High,High,Low,Cold,Clay,0
+Jade Plant,Low,High,High,Cold,Clay,0
+Calathea,High,Low,Low,Cold,Sandy,0
+Bird of Paradise,Low,Low,Low,Cold,Clay,0
+Croton,Low,Low,Low,Cold,Clay,0
+African Violet,High,Low,Low,Cold,Clay,0
+Parlor Palm,High,Low,Low,Cold,Clay,0
+Snake Plant,Medium,Low,Low,Moderate,Sandy,1
+Spider Plant,High,Medium,Medium,Warm,Loamy,1
+Peace Lily,Medium,Medium,High,Moderate,Peat,1
+Pothos,Medium,Low,Medium,Moderate,Well-draining,1
+Rubber Plant,High,Low,Low,Warm,Sandy,1
+Fiddle Leaf Fig,Medium,High,Medium,Warm,Loamy,0
+ZZ Plant,Medium,Low,Medium,Moderate,Well-draining,1
+Monstera,High,Medium,Medium,Warm,Peat,1
+Aloe Vera,Medium,Low,Low,Moderate,Sandy,1
+Boston Fern,Low,High,High,Cool,Loamy,1
+English Ivy,Low,Medium,High,Cool,Peat,1
+Philodendron,Low,High,Medium,Warm,Well-draining,1
+Chinese Evergreen,Medium,Medium,Medium,Moderate,Loamy,1
+Dracaena,Medium,Low,Low,Warm,Sandy,1
+Jade Plant,Medium,Low,Low,Moderate,Sandy,1
+Calathea,Medium,Medium,High,Moderate,Peat,1
+Bird of Paradise,Medium,Medium,Medium,Warm,Loamy,1
+Croton,Medium,Medium,Medium,Warm,Peat,1
+African Violet,Low,High,High,Cool,Peat,1
+Parlor Palm,Medium,Medium,Medium,Moderate,Loamy,1
+Snake Plant,Low,Medium,Medium,Cool,Loamy,1
+Spider Plant,Low,High,Low,Cold,Sandy,0
+Peace Lily,Low,Medium,Medium,Cool,Loamy,1
+Pothos,Low,Low,High,Warm,Peat,1
+Rubber Plant,Low,Medium,High,Cool,Peat,0
+Fiddle Leaf Fig,High,Low,High,Warm,Sandy,0
+ZZ Plant,Low,Medium,Low,Cool,Loamy,1
+Monstera,Medium,High,High,Moderate,Peat,1
+Aloe Vera,High,Medium,Low,Cold,Loamy,0
+Boston Fern,Medium,Medium,Medium,Moderate,Loamy,1
+English Ivy,Medium,High,High,Moderate,Peat,1
+Philodendron,Medium,Low,High,Moderate,Peat,1
+Chinese Evergreen,Low,Low,Medium,Warm,Sandy,1
+Dracaena,Low,Medium,Medium,Cool,Loamy,1
+Jade Plant,High,Medium,Medium,Cold,Loamy,0
+Calathea,Low,High,High,Warm,Well-draining,1
+Bird of Paradise,High,Low,High,Moderate,Sandy,1
+Croton,High,High,Medium,Moderate,Well-draining,1
+African Violet,Medium,High,Medium,Warm,Loamy,1
+Parlor Palm,Low,High,High,Cool,Peat,1
+Snake Plant,Medium,Medium,Low,Warm,Well-draining,1
+Spider Plant,Medium,Low,High,Warm,Peat,1
+Peace Lily,Medium,High,Medium,Warm,Loamy,1
+Pothos,Medium,Medium,Low,Cool,Sandy,1
+Rubber Plant,Medium,Medium,Medium,Moderate,Loamy,1
+Fiddle Leaf Fig,High,Medium,Medium,Moderate,Peat,1
+ZZ Plant,Medium,Medium,Medium,Warm,Peat,1
+Monstera,High,High,Medium,Cool,Well-draining,0
+Aloe Vera,High,Low,Medium,Warm,Well-draining,1
+Boston Fern,Low,High,Medium,Moderate,Well-draining,1
+English Ivy,Low,Low,Medium,Warm,Sandy,1
+Philodendron,High,Medium,Medium,Warm,Sandy,1
+Chinese Evergreen,Medium,High,High,Cool,Well-draining,1
+Dracaena,Medium,Medium,High,Moderate,Peat,1
+Jade Plant,Medium,Medium,Low,Warm,Loamy,1
+Calathea,Medium,High,Medium,Cool,Loamy,1
+Bird of Paradise,Medium,High,High,Cool,Peat,0
+Croton,Medium,Low,High,Cool,Sandy,0
+African Violet,Low,Medium,High,Moderate,Well-draining,1
+Parlor Palm,Medium,Low,Low,Warm,Sandy,1
